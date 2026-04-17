@@ -1,0 +1,216 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================================
+   VIRTUA VOID — Theme-aware glassmorphic gaming design system
+   All colors are HSL.
+   ============================================================ */
+
+@layer base {
+  :root {
+    /* Light theme — soft luminous glass over warm cream */
+    --background: 240 30% 97%;
+    --foreground: 260 25% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 260 25% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 260 25% 12%;
+
+    /* Brand: deep electric violet */
+    --primary: 262 75% 52%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 270 90% 70%;
+
+    --secondary: 240 25% 92%;
+    --secondary-foreground: 260 25% 18%;
+
+    --muted: 240 20% 94%;
+    --muted-foreground: 260 12% 42%;
+
+    /* Accent: warm amber glow */
+    --accent: 38 95% 58%;
+    --accent-foreground: 260 30% 10%;
+    --accent-glow: 45 100% 65%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 260 30% 88%;
+    --input: 260 30% 88%;
+    --ring: 262 75% 52%;
+
+    --radius: 0.875rem;
+
+    /* Glass surfaces */
+    --glass-bg: 0 0% 100% / 0.55;
+    --glass-border: 260 50% 70% / 0.25;
+    --glass-shadow: 260 50% 30% / 0.12;
+
+    /* Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(262 80% 55% / 0.85), hsl(285 75% 60% / 0.6), hsl(38 95% 58% / 0.45));
+    --gradient-brand: linear-gradient(135deg, hsl(262 75% 52%), hsl(285 80% 60%));
+    --gradient-accent: linear-gradient(135deg, hsl(38 95% 58%), hsl(28 100% 62%));
+    --gradient-aurora: radial-gradient(60% 80% at 20% 20%, hsl(262 80% 55% / 0.35) 0%, transparent 60%),
+                       radial-gradient(50% 70% at 80% 30%, hsl(38 95% 58% / 0.28) 0%, transparent 60%),
+                       radial-gradient(70% 90% at 50% 100%, hsl(285 80% 60% / 0.3) 0%, transparent 60%);
+
+    /* Shadows / glows */
+    --shadow-glow: 0 0 60px hsl(262 80% 60% / 0.45);
+    --shadow-amber: 0 10px 40px -10px hsl(38 95% 58% / 0.5);
+    --shadow-elevated: 0 25px 60px -15px hsl(260 50% 30% / 0.25);
+
+    /* Sidebar */
+    --sidebar-background: 240 30% 98%;
+    --sidebar-foreground: 260 25% 18%;
+    --sidebar-primary: 262 75% 52%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 25% 92%;
+    --sidebar-accent-foreground: 260 25% 18%;
+    --sidebar-border: 260 30% 88%;
+    --sidebar-ring: 262 75% 52%;
+  }
+
+  .dark {
+    /* Dark theme — deep cosmic void */
+    --background: 260 35% 6%;
+    --foreground: 240 20% 96%;
+
+    --card: 260 30% 10%;
+    --card-foreground: 240 20% 96%;
+
+    --popover: 260 30% 10%;
+    --popover-foreground: 240 20% 96%;
+
+    --primary: 270 90% 70%;
+    --primary-foreground: 260 30% 8%;
+    --primary-glow: 285 95% 75%;
+
+    --secondary: 260 25% 14%;
+    --secondary-foreground: 240 20% 96%;
+
+    --muted: 260 25% 14%;
+    --muted-foreground: 240 15% 65%;
+
+    --accent: 38 100% 65%;
+    --accent-foreground: 260 30% 8%;
+    --accent-glow: 45 100% 70%;
+
+    --destructive: 0 70% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 260 30% 18%;
+    --input: 260 30% 18%;
+    --ring: 270 90% 70%;
+
+    --glass-bg: 260 40% 10% / 0.55;
+    --glass-border: 270 60% 70% / 0.18;
+    --glass-shadow: 0 0% 0% / 0.4;
+
+    --gradient-hero: linear-gradient(135deg, hsl(270 90% 60% / 0.55), hsl(285 80% 50% / 0.4), hsl(38 100% 60% / 0.35));
+    --gradient-brand: linear-gradient(135deg, hsl(270 90% 70%), hsl(285 95% 75%));
+    --gradient-accent: linear-gradient(135deg, hsl(38 100% 65%), hsl(28 100% 60%));
+    --gradient-aurora: radial-gradient(60% 80% at 20% 20%, hsl(270 90% 60% / 0.4) 0%, transparent 60%),
+                       radial-gradient(50% 70% at 80% 30%, hsl(38 100% 60% / 0.25) 0%, transparent 60%),
+                       radial-gradient(70% 90% at 50% 100%, hsl(285 90% 55% / 0.35) 0%, transparent 60%);
+
+    --shadow-glow: 0 0 80px hsl(270 90% 70% / 0.55);
+    --shadow-amber: 0 10px 40px -10px hsl(38 100% 65% / 0.5);
+    --shadow-elevated: 0 25px 60px -15px hsl(0 0% 0% / 0.6);
+
+    --sidebar-background: 260 35% 8%;
+    --sidebar-foreground: 240 20% 92%;
+    --sidebar-primary: 270 90% 70%;
+    --sidebar-primary-foreground: 260 30% 8%;
+    --sidebar-accent: 260 25% 14%;
+    --sidebar-accent-foreground: 240 20% 96%;
+    --sidebar-border: 260 30% 18%;
+    --sidebar-ring: 270 90% 70%;
+  }
+}
+
+@layer base {
+  * { @apply border-border; }
+  html { scroll-behavior: smooth; }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "ss01", "cv11";
+  }
+}
+
+@layer components {
+  /* Glass surface (translucent gaming card) */
+  .glass {
+    background: hsl(var(--glass-bg));
+    backdrop-filter: blur(24px) saturate(160%);
+    -webkit-backdrop-filter: blur(24px) saturate(160%);
+    border: 1px solid hsl(var(--glass-border));
+    box-shadow:
+      0 1px 0 hsl(0 0% 100% / 0.08) inset,
+      0 30px 60px -20px hsl(var(--glass-shadow));
+  }
+  .glass-strong {
+    background: hsl(var(--glass-bg));
+    backdrop-filter: blur(40px) saturate(180%);
+    -webkit-backdrop-filter: blur(40px) saturate(180%);
+    border: 1px solid hsl(var(--glass-border));
+  }
+
+  /* Aurora background layer */
+  .aurora-bg::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: var(--gradient-aurora);
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  /* Gradient text */
+  .text-gradient-brand {
+    background: var(--gradient-brand);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .text-gradient-accent {
+    background: var(--gradient-accent);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  /* Animated grid */
+  .grid-bg {
+    background-image:
+      linear-gradient(hsl(var(--primary) / 0.08) 1px, transparent 1px),
+      linear-gradient(90deg, hsl(var(--primary) / 0.08) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+
+  /* Glow ring on hover */
+  .glow-ring {
+    transition: box-shadow 300ms ease, transform 300ms ease, border-color 300ms ease;
+  }
+  .glow-ring:hover {
+    box-shadow: var(--shadow-glow);
+    border-color: hsl(var(--primary) / 0.6);
+    transform: translateY(-2px);
+  }
+}
+
+@layer utilities {
+  .animate-pulse-slow { animation: pulse-slow 4s ease-in-out infinite; }
+  .animate-float { animation: float 6s ease-in-out infinite; }
+}
+
+@keyframes pulse-slow {
+  0%, 100% { opacity: 0.6; }
+  50% { opacity: 1; }
+}
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
